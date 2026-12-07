@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/yovo3566/shomer/releases/download/v1.7.0/Shomer-Setup-v1.7.exe",
-  "notes": "תיקון חשוב: ההתקנה על הטלפון לא רצה כמה פעמים במקביל."
+  "version": "1.8.0",
+  "url": "https://github.com/yovo3566/shomer/releases/download/v1.8.0/Shomer-Setup-v1.8.exe",
+  "notes": "תיקון קריטי: שלב ההתקנה על הטלפון לא רץ בכלל (בעיית runspace) — עכשיו מתוקן, וכל שגיאת adb נכתבת ליומן במלואה."
 }
