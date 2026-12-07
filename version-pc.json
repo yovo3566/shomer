@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/yovo3566/shomer/releases/download/v1.3.0/Shomer-Setup-v1.3.exe",
-  "notes": "מתקין מלא עם קיצורי דרך והסרה, בחירת מכשיר מרשימה, מסך בדיקת הגנה, בדיקת עדכונים אוטומטית."
+  "version": "1.4.0",
+  "url": "https://github.com/yovo3566/shomer/releases/download/v1.4.0/Shomer-Setup-v1.4.exe",
+  "notes": "תיקון הפעלה: ההתקנה נראית מהרגע הראשון, והאפליקציה נפתחת אוטומטית בסוף."
 }
