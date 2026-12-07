@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/yovo3566/shomer/releases/download/v1.5.0/Shomer-Setup-v1.5.exe",
-  "notes": "תיקון שגיאת התקנה — מומלץ לעדכן."
+  "version": "1.6.0",
+  "url": "https://github.com/yovo3566/shomer/releases/download/v1.6.0/Shomer-Setup-v1.6.exe",
+  "notes": "מסך ההתקנה לטלפון נפתח ישירות אחרי ההתקנה, עם בחירת מכשיר."
 }
