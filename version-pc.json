@@ -1,5 +1,5 @@
 {
-  "version": "2.4.0",
-  "url": "https://github.com/yovo3566/shomer/releases/download/v2.4.0/Shomer-Setup-v2.4.exe",
-  "notes": "האפליקציה נפתחת לבד בסוף ההתקנה, ובלי חלונות שחורים באמצע — מראה נקי כמו בגרסה הראשונה."
+  "version": "2.4.1",
+  "url": "https://github.com/yovo3566/shomer/releases/download/v2.4.1/Shomer-Setup-v2.4.1.exe",
+  "notes": "תוקנה התקנה שלא הראתה כלום — עכשיו יש חלון התקדמות, הודעת הצלחה ברורה (הותקן/עודכן), והאפליקציה נפתחת בסוף."
 }
