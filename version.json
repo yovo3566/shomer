@@ -1,6 +1,1 @@
-{
-  "versionCode": 19,
-  "versionName": "1.6.11",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.11/shomer.apk",
-  "note": "פקודות מהאתר ומהמנהל מתבצעות תוך שניות."
-}
+{"versionCode": 20, "versionName": "1.6.12", "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.12/shomer.apk", "note": "תיקון: אפליקציות חסומות נחסמות מחדש, בדיקת תקינות אוטומטית"}
