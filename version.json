@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.6.7",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.7/shomer.apk",
-  "note": "קוד QR לחיבור אפליקציית הניהול, פקודות מרחוק תוך כדקה, מגבלת זמן מסך, ועדכון שקט."
+  "versionCode": 16,
+  "versionName": "1.6.8",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.8/shomer.apk",
+  "note": "כפתור אחד \"כיבוי הגנה\" עם בחירת זמן, ועיצוב ירוק חדש."
 }
