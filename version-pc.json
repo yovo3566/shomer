@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
-  "url": "https://github.com/yovo3566/shomer/releases/download/v2.2.0/Shomer-Setup-v2.2.exe",
-  "notes": "כולל את אפליקציית הטלפון 1.4.0 עם עדכון עצמי מובנה לטלפון."
+  "version": "2.3.0",
+  "url": "https://github.com/yovo3566/shomer/releases/download/v2.3.0/Shomer-Setup-v2.3.exe",
+  "notes": "תיקון שגיאה פנימית בהתקנת הטלפון בכבל, והמתנה אוטומטית לאישור ניפוי USB. כולל טלפון 1.5.0."
 }
