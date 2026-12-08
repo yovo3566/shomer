@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.4",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.4/shomer.apk",
-  "note": "אפליקציית הניהול מתחברת גם כשהסינון פעיל. קודי רישיון מהדף, מסך הגבלות."
+  "versionCode": 13,
+  "versionName": "1.6.5",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.5/shomer.apk",
+  "note": "מגבלת זמן יומית ושבועית, עדכון שקט מתוך האפליקציה, וחיבור אפליקציית הניהול."
 }
