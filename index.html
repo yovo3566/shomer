@@ -9,14 +9,14 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800;900&family=Assistant:wght@400;500;600;700&display=swap">
 <style>
   :root{
-    --bg:#F5F7FA; --surface:#FFFFFF; --surface-2:#EEF2F7;
+    --bg:#F6F8F7; --surface:#FFFFFF; --surface-2:#EEF2F7;
     --ink:#12203A; --muted:#5A6675; --line:#E2E7EE;
-    --primary:#1D4E89; --primary-strong:#143A6B; --primary-soft:#DCE8F6;
-    --accent:#C8923A; --accent-2:#E4B65E; --accent-soft:#F5E7C8;
-    --safe:#2F7D6B;
-    --brand-1:#0C1830; --brand-2:#1B3E76; --brand-glow:rgba(228,182,94,.28);
+    --primary:#1E9E5A; --primary-strong:#12703F; --primary-soft:#E3F4EA;
+    --accent:#1E9E5A; --accent-2:#2BB86C; --accent-soft:#E3F4EA;
+    --safe:#1E9E5A;
+    --brand-1:#12703F; --brand-2:#1E9E5A; --brand-glow:rgba(255,255,255,.22);
     --shadow:0 10px 30px rgba(18,32,58,.10); --shadow-sm:0 3px 12px rgba(18,32,58,.08);
-    --radius:16px; --radius-lg:24px;
+    --radius:22px; --radius-lg:32px;
     --maxw:1120px;
     --ff-display:"Heebo",system-ui,"Segoe UI",Arial,sans-serif;
     --ff-body:"Assistant",system-ui,"Segoe UI",Arial,sans-serif;
@@ -25,8 +25,8 @@
     @media (prefers-color-scheme: dark){
       --bg:#0D131C; --surface:#151D29; --surface-2:#1C2632;
       --ink:#EAF1FA; --muted:#9DA9B9; --line:#26303F;
-      --primary:#4E86C8; --primary-strong:#6FA0DA; --primary-soft:#1B2A3F;
-      --accent:#E4B65E; --accent-2:#F0C978; --accent-soft:#2A2415;
+      --primary:#2BB86C; --primary-strong:#5BD08F; --primary-soft:#173226;
+      --accent:#2BB86C; --accent-2:#5BD08F; --accent-soft:#173226;
       --safe:#59B39B;
       --shadow:0 12px 34px rgba(0,0,0,.45); --shadow-sm:0 3px 14px rgba(0,0,0,.35);
     }
@@ -34,8 +34,8 @@
   :root[data-theme="dark"]{
     --bg:#0D131C; --surface:#151D29; --surface-2:#1C2632;
     --ink:#EAF1FA; --muted:#9DA9B9; --line:#26303F;
-    --primary:#4E86C8; --primary-strong:#6FA0DA; --primary-soft:#1B2A3F;
-    --accent:#E4B65E; --accent-2:#F0C978; --accent-soft:#2A2415;
+    --primary:#2BB86C; --primary-strong:#5BD08F; --primary-soft:#173226;
+    --accent:#2BB86C; --accent-2:#5BD08F; --accent-soft:#173226;
     --safe:#59B39B;
     --shadow:0 12px 34px rgba(0,0,0,.45); --shadow-sm:0 3px 14px rgba(0,0,0,.35);
   }
@@ -60,8 +60,8 @@
     font-size:16px; padding:13px 24px; border-radius:999px; border:1.5px solid transparent; cursor:pointer;
     transition:transform .15s ease, box-shadow .15s ease, background .15s ease}
   .btn:hover{transform:translateY(-2px)}
-  .btn-primary{background:linear-gradient(135deg,var(--accent-2),var(--accent)); color:#22160A;
-    box-shadow:0 8px 22px rgba(200,146,58,.35)}
+  .btn-primary{background:linear-gradient(135deg,var(--accent-2),var(--accent)); color:#fff;
+    box-shadow:0 8px 22px rgba(30,158,90,.35)}
   .btn-ghost{background:transparent; border-color:rgba(255,255,255,.35); color:#fff}
   .btn-solid{background:var(--primary); color:#fff}
   .btn-solid:hover{background:var(--primary-strong)}
@@ -85,12 +85,14 @@
   .hero .wrap{position:relative; display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center;
     padding-block:84px}
   .hero h1{font-size:clamp(34px,5vw,56px); font-weight:900; color:#fff}
-  .hero h1 .hl{color:var(--accent-2)}
-  .hero p.lead{color:#C6D4E8; margin-top:18px; max-width:34ch}
+  .hero h1 .hl{color:#C9F3D9}
+  .hero .eyebrow{color:#D9F7E5}
+  .hero .btn-primary{background:#fff; color:#12703F; box-shadow:0 8px 22px rgba(0,0,0,.18)}
+  .hero p.lead{color:#E3F4EA; margin-top:18px; max-width:34ch}
   .hero-cta{display:flex; gap:14px; flex-wrap:wrap; margin-top:30px}
-  .hero-trust{display:flex; gap:22px; flex-wrap:wrap; margin-top:34px; color:#AFC0D8; font-size:14.5px; font-weight:600}
+  .hero-trust{display:flex; gap:22px; flex-wrap:wrap; margin-top:34px; color:#D9F7E5; font-size:14.5px; font-weight:600}
   .hero-trust span{display:flex; align-items:center; gap:8px}
-  .hero-trust svg{color:var(--accent-2)}
+  .hero-trust svg{color:#C9F3D9}
   .hero-anim{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
   .hero-anim.d2{animation-delay:.08s} .hero-anim.d3{animation-delay:.16s}
   @keyframes rise{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
@@ -127,7 +129,7 @@
     padding:28px 24px}
   .step::before{counter-increment:step; content:counter(step); position:absolute; inset-inline-start:24px; top:-20px;
     width:44px; height:44px; border-radius:50%; display:grid; place-items:center; font-family:var(--ff-display);
-    font-weight:900; font-size:19px; color:#22160A; background:linear-gradient(135deg,var(--accent-2),var(--accent));
+    font-weight:900; font-size:19px; color:#fff; background:linear-gradient(135deg,var(--accent-2),var(--accent));
     box-shadow:0 6px 16px rgba(200,146,58,.4)}
   .step h3{font-size:19px; font-weight:800; margin:14px 0 6px}
   .step p{color:var(--muted); font-size:15.5px}
@@ -136,9 +138,9 @@
   .prices{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; max-width:1040px; margin-inline:auto; align-items:stretch}
   .price{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg); padding:30px 26px;
     box-shadow:var(--shadow-sm); position:relative; display:flex; flex-direction:column}
-  .price.feat{border-color:var(--accent); box-shadow:0 14px 40px rgba(200,146,58,.18)}
+  .price.feat{border-color:var(--accent); box-shadow:0 14px 40px rgba(30,158,90,.18)}
   .badge{position:absolute; top:-13px; inset-inline-end:24px; background:linear-gradient(135deg,var(--accent-2),var(--accent));
-    color:#22160A; font-family:var(--ff-display); font-weight:800; font-size:12.5px; padding:5px 13px; border-radius:999px}
+    color:#fff; font-family:var(--ff-display); font-weight:800; font-size:12.5px; padding:5px 13px; border-radius:999px}
   .opt-method{font-family:var(--ff-display); font-weight:700; letter-spacing:.08em; text-transform:uppercase;
     font-size:11.5px; color:var(--accent)}
   .price h3{font-size:20px; font-weight:800; margin-top:4px}
@@ -222,8 +224,8 @@
   <div class="wrap nav-inner">
     <a class="brand" href="#top">
       <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <path d="M24 4 8 11v13c0 10 6.8 16.9 16 20 9.2-3.1 16-10 16-20V11L24 4Z" fill="#1D4E89"/>
-        <path d="M24 4 8 11v13c0 10 6.8 16.9 16 20 9.2-3.1 16-10 16-20V11L24 4Z" stroke="#E4B65E" stroke-width="1.5"/>
+        <path d="M24 4 8 11v13c0 10 6.8 16.9 16 20 9.2-3.1 16-10 16-20V11L24 4Z" fill="#1E9E5A"/>
+        <path d="M24 4 8 11v13c0 10 6.8 16.9 16 20 9.2-3.1 16-10 16-20V11L24 4Z" stroke="#FFFFFF" stroke-width="1.5"/>
         <path d="m16.5 24.5 5 5 10-11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
       שומר
@@ -268,25 +270,25 @@
       <!-- Phone mock -->
       <svg class="phone hero-anim d3" viewBox="0 0 260 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="מסך האפליקציה שומר">
         <rect x="6" y="6" width="248" height="508" rx="38" fill="#0A1526"/>
-        <rect x="16" y="16" width="228" height="488" rx="30" fill="#F5F7FA"/>
+        <rect x="16" y="16" width="228" height="488" rx="30" fill="#F6F8F7"/>
         <rect x="96" y="24" width="68" height="8" rx="4" fill="#0A1526"/>
         <!-- shield -->
         <g transform="translate(130 96)">
-          <path d="M0 -34 -26 -22v22c0 17 11 28.5 26 33 15-4.5 26-16 26-33v-22L0 -34Z" fill="#1D4E89" stroke="#E4B65E" stroke-width="2"/>
+          <path d="M0 -34 -26 -22v22c0 17 11 28.5 26 33 15-4.5 26-16 26-33v-22L0 -34Z" fill="#1E9E5A" stroke="#FFFFFF" stroke-width="2"/>
           <path d="m-11 2 8 8 16-18" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
         </g>
         <text x="130" y="172" text-anchor="middle" font-family="Heebo,sans-serif" font-weight="800" font-size="20" fill="#12203A">ניהול הסינון</text>
-        <rect x="34" y="192" width="192" height="52" rx="12" fill="#EAF1FB"/>
-        <circle cx="204" cy="218" r="8" fill="#2F7D6B"/>
+        <rect x="34" y="192" width="192" height="52" rx="12" fill="#E3F4EA"/>
+        <circle cx="204" cy="218" r="8" fill="#1E9E5A"/>
         <text x="192" y="223" text-anchor="end" font-family="Assistant,sans-serif" font-size="13" fill="#3C4A5E">הסינון פעיל</text>
-        <rect x="34" y="256" width="192" height="42" rx="11" fill="#1D4E89"/>
+        <rect x="34" y="256" width="192" height="42" rx="11" fill="#1E9E5A"/>
         <text x="130" y="282" text-anchor="middle" font-family="Heebo,sans-serif" font-weight="700" font-size="14" fill="#fff">אפליקציות מאושרות</text>
         <rect x="34" y="308" width="192" height="42" rx="11" fill="#EEF2F7"/>
         <text x="130" y="334" text-anchor="middle" font-family="Heebo,sans-serif" font-weight="700" font-size="14" fill="#12203A">סינון אתרים</text>
         <rect x="34" y="360" width="192" height="42" rx="11" fill="#EEF2F7"/>
         <text x="130" y="386" text-anchor="middle" font-family="Heebo,sans-serif" font-weight="700" font-size="14" fill="#12203A">מגבלת זמן ומצב שבת</text>
-        <rect x="34" y="412" width="192" height="42" rx="11" fill="#F5E7C8"/>
-        <text x="130" y="438" text-anchor="middle" font-family="Heebo,sans-serif" font-weight="700" font-size="14" fill="#7A5A17">רישיון פעיל ✓</text>
+        <rect x="34" y="412" width="192" height="42" rx="11" fill="#E3F4EA"/>
+        <text x="130" y="438" text-anchor="middle" font-family="Heebo,sans-serif" font-weight="700" font-size="14" fill="#12703F">רישיון פעיל ✓</text>
       </svg>
     </div>
   </section>
@@ -483,7 +485,7 @@
   <div class="wrap foot">
     <a class="brand" href="#top">
       <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <path d="M24 4 8 11v13c0 10 6.8 16.9 16 20 9.2-3.1 16-10 16-20V11L24 4Z" fill="#1D4E89"/>
+        <path d="M24 4 8 11v13c0 10 6.8 16.9 16 20 9.2-3.1 16-10 16-20V11L24 4Z" fill="#1E9E5A"/>
         <path d="m16.5 24.5 5 5 10-11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
       שומר
