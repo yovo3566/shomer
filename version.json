@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.0/shomer.apk",
-  "note": "תיקון קריטי: האינטרנט והתחברות לגוגל עובדים גם כשהסינון פעיל. ניהול מרחוק מחובר — קוד הצימוד מוצג במסך הניהול. סמלי מסך הבית לא זזים יותר בנעילה/פתיחה."
+  "versionCode": 10,
+  "versionName": "1.6.2",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.2/shomer.apk",
+  "note": "מסך הגבלות חדש בניהול (כל ההגבלות עם מתגים והסברים), תיקון הצימוד עם הניהול מרחוק, סיסמת מנהל באורך מלא."
 }
