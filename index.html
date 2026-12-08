@@ -154,6 +154,10 @@
   .price li.pro svg{color:var(--safe)}
   .price li.con svg{color:var(--danger)}
   .price .btn{width:100%; justify-content:center; margin-top:auto}
+  .price.unavail{opacity:.62}
+  ul.plain{margin:0 0 18px; padding:0; list-style:none; display:grid; gap:8px}
+  ul.plain li{position:relative; padding-inline-start:20px; color:var(--muted); font-size:14.5px; line-height:1.5}
+  ul.plain li::before{content:''; position:absolute; inset-inline-start:0; top:9px; width:7px; height:7px; border-radius:50%; background:var(--accent,#2E7D32)}
   .price-note{text-align:center; color:var(--muted); font-size:14px; margin-top:22px}
 
   /* FAQ */
@@ -379,19 +383,9 @@
           <h3>קובץ APK בלבד</h3>
           <p class="sub">מקבלים את הקובץ ומתקינים לבד — למי שמתמצא טכנית.</p>
           <div class="amount">₪10 <small>למכשיר</small></div>
-          <p class="opt-h">יתרונות</p>
-          <ul>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> הרישיון המלא לטלפון — אותו סינון בדיוק</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> מיידי — מקבלים את הקובץ ומתחילים</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> פרטי — מתקינים לבד, בלי שאף אחד נוגע בטלפון</li>
-          </ul>
-          <p class="opt-h">חסרונות</p>
-          <ul>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> דורש מחשב ופקודה טכנית (adb) להגדרה מלאה</li>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> בלי השלב הזה אפשר להסיר את הסינון בקלות</li>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> ללא ליווי או תמיכה בהתקנה</li>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> מתאים רק למי שמתמצא טכנית</li>
-          </ul>
+          <ul class="plain"><li>הרישיון המלא לטלפון — אותו סינון בדיוק</li><li>מיידי — מקבלים את הקובץ ומתחילים</li><li>דורש הגדרה טכנית עצמאית (adb)</li></ul>
+          
+          
           <a class="btn btn-solid" href="#contact">לרכישה</a>
         </div>
         <div class="price">
@@ -400,44 +394,25 @@
           <h3>טלפון</h3>
           <p class="sub">אנחנו מתקינים בלחיצה דרך המחשב — בלי כאב ראש.</p>
           <div class="amount">₪10 <small>למכשיר</small></div>
-          <p class="opt-h">יתרונות</p>
-          <ul>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> התקנה בלחיצה דרך המחשב — בלי ידע טכני</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> כל ההגנות פעילות אוטומטית — כולל חסימת הסרה</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> אתרים, אפליקציות, מגבלות זמן ושבת</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> קוד שחזור אם שוכחים את קוד המנהל</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> ליווי בהתקנה ועדכונים כלולים</li>
-          </ul>
-          <p class="opt-h">חסרונות</p>
-          <ul>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> צריך מחשב עם כבל USB לרגע ההתקנה (פעם אחת)</li>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> ההגנה על הטלפון בלבד (לא על המחשב)</li>
-          </ul>
+          <ul class="plain"><li>התקנה בלחיצה דרך המחשב — בלי ידע טכני</li><li>כל ההגנות פעילות — כולל חסימת הסרה</li><li>אתרים, אפליקציות ומגבלות זמן</li><li>קוד שחזור וליווי כלולים</li></ul>
+          
+          
           <a class="btn btn-solid" href="#contact">לרכישה</a>
         </div>
-        <div class="price feat">
-          <span class="badge">הכי משתלם</span>
+        <div class="price feat unavail">
+          <span class="badge">לא זמין זמנית</span>
           <span class="opt-method">חבילה מלאה</span>
           <h3>טלפון + מחשב</h3>
           <p class="sub">אותה הגנה גם על מחשב Windows.</p>
           <div class="amount">₪20 <small>חבילה</small></div>
-          <p class="opt-h">יתרונות</p>
-          <ul>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> כל מה שיש בהתקנה המלאה לטלפון</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> סינון תוכן גם על מחשב Windows</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> נעילת הגדרות בקוד גם במחשב</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> הכי משתלם — חוסך לעומת קנייה בנפרד</li>
-            <li class="pro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> עדיפות בתמיכה</li>
-          </ul>
-          <p class="opt-h">חסרונות</p>
-          <ul>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> שני מכשירים להגדיר (טלפון + מחשב)</li>
-            <li class="con"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg> סינון המחשב עובד על Windows בלבד</li>
-          </ul>
-          <a class="btn btn-primary" href="#contact">לרכישה</a>
+          <ul class="plain"><li>כל מה שיש בתוכנית הטלפון</li><li>סינון גם על מחשב Windows</li></ul>
+          
+          
+          <span class="btn btn-primary" style="opacity:.55; pointer-events:none">לא זמין כרגע</span>
         </div>
       </div>
       <p class="price-note">תשלום חד-פעמי דרך יצירת קשר, ואז נשלח קוד הפעלה אישי למכשיר.</p>
+      <p class="price-note">חשוב לדעת: אין דבר כזה סינון מושלם. אנחנו עושים את המיטב כדי לחסום תוכן לא ראוי, אבל שום מערכת לא חוסמת הכול.</p>
     </div>
   </section>
 
