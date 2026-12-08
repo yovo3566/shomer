@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.4.0/shomer.apk",
-  "note": "עדכון אוטומטי מובנה + סנכרון מרחוק"
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.4.1/shomer.apk",
+  "note": "אימות קוד צימוד בשליפת פקודות"
 }
