@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.6.8",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.8/shomer.apk",
-  "note": "כפתור אחד \"כיבוי הגנה\" עם בחירת זמן, ועיצוב ירוק חדש."
+  "versionCode": 17,
+  "versionName": "1.6.9",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.9/shomer.apk",
+  "note": "ארבעה טאבים: אפליקציות, אתרים, זמנים וזמן מסך, והגדרות."
 }
