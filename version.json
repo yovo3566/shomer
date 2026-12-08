@@ -1,5 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "note": "מראה חדש ומודרני, בקשת גישה, התראות אבטחה, רקע למסך הבית ורישיון."
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.4.0/shomer.apk",
+  "note": "עדכון אוטומטי מובנה + סנכרון מרחוק"
 }
