@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "url": "https://github.com/yovo3566/shomer/releases/download/v2.0.0/Shomer-Setup-v2.0.exe",
-  "notes": "תיקון תקיעת התקנה ותיקון מנגנון העדכון האוטומטי."
+  "version": "2.1.0",
+  "url": "https://github.com/yovo3566/shomer/releases/download/v2.1.0/Shomer-Setup-v2.1.exe",
+  "notes": "תיקון שגיאת סוף התקנה ומניעת הרצות כפולות."
 }
