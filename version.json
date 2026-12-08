@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.5",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.5/shomer.apk",
-  "note": "מגבלת זמן יומית ושבועית, עדכון שקט מתוך האפליקציה, וחיבור אפליקציית הניהול."
+  "versionCode": 14,
+  "versionName": "1.6.6",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.6.6/shomer.apk",
+  "note": "מגבלת זמן יומית ושבועית, עדכון שקט מתוך האפליקציה, וחיבור אפליקציית הניהול לשרת בלבד."
 }
