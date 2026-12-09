@@ -1,6 +1,1 @@
-{
-  "versionCode": 15,
-  "versionName": "0.8.0",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/manager-v0.8.0/shomer-manager.apk",
-  "note": "עיצוב חדש בכחול כמו אפליקציית הטלפון + מה חדש"
-}
+{"versionCode": 16, "versionName": "0.9.0", "url": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.0/shomer-manager.apk", "note": "כרטיסים נגללים במסך הבית + רמת סינון: בסיסית, מתונה או קשוחה"}
