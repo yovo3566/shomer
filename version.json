@@ -1,6 +1,1 @@
-{
-  "versionCode": 31,
-  "versionName": "1.9.4",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.4/app-release.apk",
-  "note": "אבחון גלישה לפי שאילתה + הודעת מה חדש אחרי עדכון"
-}
+{"versionCode":32,"versionName":"1.9.5","apkUrl":"https://github.com/yovo3566/shomer/releases/download/phone-v1.9.5/app-release.apk","notes":"יומן חסימות מסנן תוכן + יומן DNS"}
