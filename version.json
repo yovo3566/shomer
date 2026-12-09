@@ -1,1 +1,8 @@
-{"versionCode": 38, "versionName": "1.9.12", "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.12/app-release.apk", "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.12/app-release.apk", "notes": "שומר מסך + הודעת סיבה בכל חסימה + סימון הרשאות פעילות", "note": "שומר מסך + הודעת סיבה בכל חסימה + סימון הרשאות פעילות"}
+{
+  "version": "1.9.13",
+  "versionCode": 39,
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.13/app-release.apk",
+  "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.13/app-release.apk",
+  "notes": "תוקן שומר המסך (שעון גדול עם תאריך עברי וחגים)\nשיפורי זיהוי חסימות\nתיקונים קטנים",
+  "note": "תוקן שומר המסך (שעון גדול עם תאריך עברי וחגים)\nשיפורי זיהוי חסימות\nתיקונים קטנים"
+}
