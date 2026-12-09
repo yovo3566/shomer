@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.9.3",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.3/app-release.apk",
-  "note": "תיקון אינטרנט עם סינון פעיל, אבחון DNS, והגדרות לא ננעלות יותר"
+  "versionCode": 31,
+  "versionName": "1.9.4",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.4/app-release.apk",
+  "note": "אבחון גלישה לפי שאילתה + הודעת מה חדש אחרי עדכון"
 }
