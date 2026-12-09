@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.1/app-release.apk",
-  "note": "חסימת Shorts מכל נתיב + חסימת לשונית עדכונים בוואטסאפ"
+  "versionCode": 29,
+  "versionName": "1.9.2",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.2/app-release.apk",
+  "note": "אבחון DNS מרחוק + תיקון שרשרת הרזולברים"
 }
