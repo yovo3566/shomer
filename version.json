@@ -1,9 +1,9 @@
 {
-  "version": "1.9.13",
-  "versionName": "1.9.13",
-  "versionCode": 39,
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.13/app-release.apk",
-  "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.13/app-release.apk",
-  "notes": "תוקן שומר המסך (שעון גדול עם תאריך עברי וחגים)\nשיפורי זיהוי חסימות\nתיקונים קטנים",
-  "note": "תוקן שומר המסך (שעון גדול עם תאריך עברי וחגים)\nשיפורי זיהוי חסימות\nתיקונים קטנים"
+  "version": "1.9.14",
+  "versionName": "1.9.14",
+  "versionCode": 40,
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.14/app-release.apk",
+  "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.14/app-release.apk",
+  "notes": "וידג׳ט חדש למסך הבית: תאריך עברי, חג ופרשת השבוע\nהתראה קבועה עם התאריך העברי — נראית גם במסך הנעילה\nתיקוני שרת",
+  "note": "וידג׳ט חדש למסך הבית: תאריך עברי, חג ופרשת השבוע\nהתראה קבועה עם התאריך העברי — נראית גם במסך הנעילה\nתיקוני שרת"
 }
