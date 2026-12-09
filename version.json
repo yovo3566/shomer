@@ -1,1 +1,9 @@
-{"version": "1.9.21", "versionName": "1.9.21", "versionCode": 47, "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.21/app-release.apk", "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.21/app-release.apk", "notes": "אזור הניהול ננעל מחדש גם כשיוצאים ממסך סריקת הברקוד", "note": "אזור הניהול ננעל מחדש גם כשיוצאים ממסך סריקת הברקוד"}
+{
+  "version": "1.9.27",
+  "versionName": "1.9.27",
+  "versionCode": 53,
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.27/app-release.apk",
+  "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.27/app-release.apk",
+  "notes": "הגדרות מקובצות ובחירת גודל טקסט | צבע כותרת לפי מצב ההגנה | אנימציית מגן בנעילה | אתרים ככרטיסים עם אייקונים | גופן Heebo | מסך פתיחה | שורת סטטיסטיקות | מעברי מסך רכים",
+  "note": "הגדרות מקובצות ובחירת גודל טקסט | צבע כותרת לפי מצב ההגנה | אנימציית מגן בנעילה | אתרים ככרטיסים עם אייקונים | גופן Heebo | מסך פתיחה | שורת סטטיסטיקות | מעברי מסך רכים"
+}
