@@ -1,1 +1,6 @@
-{"versionCode": 24, "versionName": "1.7.2", "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.7.2/shomer.apk", "note": "מגבלות יומיות לאפליקציות ובקשת זמן נוסף, סטטיסטיקה שבועית, מצב לימודים"}
+{
+  "versionCode": 26,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.8.0/shomer.apk",
+  "note": "חסימה בתוך אפליקציות: Shorts, סטטוסים, Reels ועוד. אחרי ההתקנה צריך הקשה אחת להפעלת הנגישות."
+}
