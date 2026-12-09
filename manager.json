@@ -1,1 +1,9 @@
-{"version": "0.9.7", "versionName": "0.9.7", "versionCode": 23, "apkUrl": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.7/shomer-manager.apk", "url": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.7/shomer-manager.apk", "notes": "אזור הניהול ננעל מחדש בכל יציאה - מומלץ להגדיר קוד לאפליקציה", "note": "אזור הניהול ננעל מחדש בכל יציאה - מומלץ להגדיר קוד לאפליקציה"}
+{
+  "version": "0.9.9",
+  "versionName": "0.9.9",
+  "versionCode": 25,
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.9/shomer-manager.apk",
+  "url": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.9/shomer-manager.apk",
+  "notes": "תפריט תחתון: ראשי/סנכרון/הגדרות | התקדמות הורדה באחוזים | מעברי מסך רכים והודעות מעוצבות | כרטיס סיכום יומי",
+  "note": "תפריט תחתון: ראשי/סנכרון/הגדרות | התקדמות הורדה באחוזים | מעברי מסך רכים והודעות מעוצבות | כרטיס סיכום יומי"
+}
