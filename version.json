@@ -1,9 +1,1 @@
-{
-  "version": "1.9.31",
-  "versionName": "1.9.31",
-  "versionCode": 57,
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.31/app-release.apk",
-  "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.31/app-release.apk",
-  "notes": "תיקון דחוף: מצב כהה לא מקריס יותר בכניסה לאפליקציה",
-  "note": "תיקון דחוף: מצב כהה לא מקריס יותר בכניסה לאפליקציה"
-}
+{"version":"1.9.32","versionName":"1.9.32","versionCode":58,"apkUrl":"https://github.com/yovo3566/shomer/releases/download/phone-v1.9.32/app-release.apk","url":"https://github.com/yovo3566/shomer/releases/download/phone-v1.9.32/app-release.apk","notes":"טיפול בקריסה בכניסה: העלאת מעקב שגיאה בסנכרון, איפוס מרחוק של מצב כהות, הקשחת מצב כהות.","note":"טיפול בקריסה בכניסה: העלאת מעקב שגיאה בסנכרון, איפוס מרחוק של מצב כהות, הקשחת מצב כהות."}
