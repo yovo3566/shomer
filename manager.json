@@ -1,9 +1,9 @@
 {
-  "version": "0.9.10",
-  "versionName": "0.9.10",
-  "versionCode": 26,
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.10/shomer-manager.apk",
-  "url": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.10/shomer-manager.apk",
-  "notes": "מצב כהה: אוטומטי לפי המערכת או בחירה ידנית (בלשונית הגדרות)",
-  "note": "מצב כהה: אוטומטי לפי המערכת או בחירה ידנית (בלשונית הגדרות)"
+  "version": "0.9.11",
+  "versionName": "0.9.11",
+  "versionCode": 27,
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.11/shomer-manager.apk",
+  "url": "https://github.com/yovo3566/shomer/releases/download/manager-v0.9.11/shomer-manager.apk",
+  "notes": "מסך הגדרות אחד: נעילה ועדכון הטלפון עברו ללשונית ההגדרות",
+  "note": "מסך הגדרות אחד: נעילה ועדכון הטלפון עברו ללשונית ההגדרות"
 }
