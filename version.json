@@ -1,9 +1,9 @@
 {
-  "version": "1.9.29",
-  "versionName": "1.9.29",
-  "versionCode": 55,
-  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.29/app-release.apk",
-  "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.29/app-release.apk",
-  "notes": "מצב כהה (אוטומטי או ידני) | וידג׳טים מעוצבים מחדש עם רמת סינון | אייקון אפליקציה מחודש",
-  "note": "מצב כהה (אוטומטי או ידני) | וידג׳טים מעוצבים מחדש עם רמת סינון | אייקון אפליקציה מחודש"
+  "version": "1.9.30",
+  "versionName": "1.9.30",
+  "versionCode": 56,
+  "apkUrl": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.30/app-release.apk",
+  "url": "https://github.com/yovo3566/shomer/releases/download/phone-v1.9.30/app-release.apk",
+  "notes": "צבע קבוע לכל רמת סינון (ירוק/כתום/אדום) במסך הבית | מצב כהה | וידג׳טים מחודשים | אייקון מחודש",
+  "note": "צבע קבוע לכל רמת סינון (ירוק/כתום/אדום) במסך הבית | מצב כהה | וידג׳טים מחודשים | אייקון מחודש"
 }
